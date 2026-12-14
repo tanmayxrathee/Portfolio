@@ -77,12 +77,10 @@ export const content = {
     label: "Say hello",
     title: "Have a good one to make?",
     note: "I’m open to a conversation about ideas, code, or creative work.",
-    email: "your-email@example.com",
+    email: "tanmayxrathee@gmail.com",
     socials: [
-      { name: "GitHub", href: "https://github.com/your-handle" },
-      { name: "LinkedIn", href: "https://www.linkedin.com/in/your-handle" },
-      { name: "Instagram", href: "https://www.instagram.com/your-handle" },
-      { name: "YouTube", href: "https://www.youtube.com/@your-handle" },
+      { name: "GitHub", href: "https://github.com/tanmayxrathee" },
+      { name: "LinkedIn", href: "https://www.linkedin.com/in/tanmayxrathee/" },
     ],
   },
   controls: {
